@@ -6,7 +6,7 @@ const total = (notaprimeirobi +notasegundobi + notaterceirobi + notaquartobi) / 
 
 console.log(total);
 
-const nome = 'Juliana';
+const nome = 'Rassi';
 console.log('Meu nome é: ' + nome);
 
 console.log('A media é ' + total.toFixed(2));
